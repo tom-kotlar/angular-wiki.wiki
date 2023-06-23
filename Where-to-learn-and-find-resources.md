@@ -1,8 +1,17 @@
-I am a code boot camp graduate. Where we used React on Front End. My first job company used Angular. 
-So, my main task was researching and finding good resources to learn. When You type _How to learn Angular?_ into Google, you will get many hits with online courses, blogs, youtube videos, and stack overflow. Where do I start? 
-There are a few ways to learn. Some people prefer to read documentation or blogs, while others are more visual and prefer video content, and others like hands-on practice or pair programming. 
-My first clue was to find somebody from the content creators' community, who knows his stuff and I can learn. Soon I found out there are plenty and the content that time was available was outdated (in the beginning there was AngularJS). 
-I would suggest subscribing to this newsletter, it's eye-opening. Even if you have plenty of experience, the Angular framework is constantly evolving and it's great to be up to date. 
+Introduction:
+"Picture this: I was a fresh-faced code boot camp graduate, armed with React knowledge, ready to conquer the tech world. Little did I know that my first job would plunge me into the mystical realm of Angular! Cue the dramatic music. My mission? To unravel the secrets of this enigmatic framework. So, armed with my trusty keyboard and a determined spirit, I set out on a quest to find the holy grail of Angular learning resources. But where to begin?"
+
+The Great Google Odyssey:
+"As any modern-day seeker of knowledge would do, I turned to our trusted advisor, Google. I typed in the sacred incantation, 'How to learn Angular?' and hit enter, bracing myself for the onslaught of information. And boy, did I get hits! Online courses, blogs, YouTube videos, and the never-ending abyss of Stack Overflow. It was like stepping into a labyrinth of possibilities. But fear not, dear reader, for I shall guide you through this maze!"
+
+The Learning Styles Clash:
+"Just like our code, we developers come in different flavours. Some are textual learners, devouring documentation and blog posts like ancient scrolls. Others are visual wizards, yearning for video content to bring Angular's secrets to life. And then there are the hands-on adventurers, seeking the thrill of practical exercises and pair programming. Which path should you choose? Well, that's for you to decide, but let me share my own tale."
+
+The Quest for the Content Creator Guru:
+"As I delved deeper into the Angular abyss, I realized I needed a guide—a wise sage from the content creators' community, who could lead me to the promised land of Angular mastery. Alas, the landscape was vast, and many had come before me, leaving outdated breadcrumbs (hello, AngularJS!). But fear not! I stumbled upon a hidden gem: a newsletter that became my beacon of hope. Subscribing to it was like opening a treasure chest of eye-opening revelations."
+
+Keeping Up with the Angular:
+"You might think that having a few years under your belt makes you invincible. But let me tell you a secret: the Angular framework is a shape-shifting beast, constantly evolving and surprising even the most seasoned developers. That's why staying up to date is crucial. So, my friend, I implore you—to subscribe to this newsletter."
 
 **Written resources**
 * [Angular Documentation](https://angular.io/docs)
