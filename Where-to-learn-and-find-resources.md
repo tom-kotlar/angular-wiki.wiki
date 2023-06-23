@@ -4,16 +4,30 @@ There are a few ways to learn. Some people prefer to read documentation or blogs
 My first clue was to find somebody from the content creators' community, who knows his stuff and I can learn. Soon I found out there are plenty and the content that time was available was outdated (in the beginning there was AngularJS). 
 I would suggest subscribing to this newsletter, it's eye-opening. Even if you have plenty of experience, the Angular framework is constantly evolving and it's great to be up to date. 
 
-**Written resources: **
+**Written resources**
 * [Angular Documentation](https://angular.io/docs)
 * [Angular Blog](https://blog.angular.io/)
 * [Free Code Camp - Angular Blogs](https://www.freecodecamp.org/news/tag/angular/)
 * [AngularJS Wiki](https://www.angularjswiki.com/)
+* [eneajahollari](https://eneajahollari.medium.com)
 
 **Podcasts**
 * [Angular Air](https://www.youtube.com/@AngularAirPodcast/streams)
 * [Angular Master Podcast](https://open.spotify.com/show/1wgZAEEIoRZ8eP78LTbyZf?si=3466ce5d569f4ecb)
 * [The Angular Plus Show](https://open.spotify.com/show/1PrLErQHBqBhZsRV1KHhGM)
+
+**Online Courses**
+* [Angular - The Complete Guide (2023 Edition)](https://www.udemy.com/course/the-complete-guide-to-angular-2/?utm_source=aff-campaign&utm_medium=udemyads&LSNPUBID=a1LgFw09t88&ranMID=47901&ranEAID=a1LgFw09t88&ranSiteID=a1LgFw09t88-YuAqTAW8mn6E2FZjHdZURA)
+* [The Complete Angular Course: Beginner to Advanced](https://www.udemy.com/course/the-complete-angular-master-class/)
+
+**Youtube**
+
+
+
+
+
+
+
 
 
 
