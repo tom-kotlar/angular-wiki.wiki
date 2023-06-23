@@ -9,7 +9,7 @@ I would suggest subscribing to this newsletter, it's eye-opening. Even if you ha
 * [Angular Blog](https://blog.angular.io/)
 * [Free Code Camp - Angular Blogs](https://www.freecodecamp.org/news/tag/angular/)
 * [AngularJS Wiki](https://www.angularjswiki.com/)
-* [eneajahollari](https://eneajahollari.medium.com)
+* [Eneajahollari](https://eneajahollari.medium.com)
 
 **Podcasts**
 * [Angular Air](https://www.youtube.com/@AngularAirPodcast/streams)
@@ -19,6 +19,7 @@ I would suggest subscribing to this newsletter, it's eye-opening. Even if you ha
 **Online Courses**
 * [Angular - The Complete Guide (2023 Edition)](https://www.udemy.com/course/the-complete-guide-to-angular-2/?utm_source=aff-campaign&utm_medium=udemyads&LSNPUBID=a1LgFw09t88&ranMID=47901&ranEAID=a1LgFw09t88&ranSiteID=a1LgFw09t88-YuAqTAW8mn6E2FZjHdZURA)
 * [The Complete Angular Course: Beginner to Advanced](https://www.udemy.com/course/the-complete-angular-master-class/)
+* [Fundamentals of Angular](https://thinkster.io/topics/angular2)
 
 **Youtube**
 
