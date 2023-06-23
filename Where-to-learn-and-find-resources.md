@@ -11,9 +11,9 @@ I would suggest subscribing to this newsletter, it's eye-opening. Even if you ha
 * [AngularJS Wiki](https://www.angularjswiki.com/)
 
 **Podcasts**
-[Angular Air](https://www.youtube.com/@AngularAirPodcast/streams)
-[Angular Master Podcast](https://open.spotify.com/show/1wgZAEEIoRZ8eP78LTbyZf?si=3466ce5d569f4ecb)
-[The Angular Plus Show](https://open.spotify.com/show/1PrLErQHBqBhZsRV1KHhGM)
+* [Angular Air](https://www.youtube.com/@AngularAirPodcast/streams)
+* [Angular Master Podcast](https://open.spotify.com/show/1wgZAEEIoRZ8eP78LTbyZf?si=3466ce5d569f4ecb)
+* [The Angular Plus Show](https://open.spotify.com/show/1PrLErQHBqBhZsRV1KHhGM)
 
 
 
