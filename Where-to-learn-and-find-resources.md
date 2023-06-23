@@ -1,0 +1,1 @@
+I am a code boot camp graduate. Where we used React on Front End. My first job company used Angular. So, my main task was to research and find good resources to learn. When You type _how to learn Angular?_ to Google, you will get a ton of hits with some blogs, videos, stack overflow.
