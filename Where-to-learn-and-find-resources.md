@@ -1,1 +1,4 @@
-I am a code boot camp graduate. Where we used React on Front End. My first job company used Angular. So, my main task was to research and find good resources to learn. When You type _how to learn Angular?_ to Google, you will get a ton of hits with some blogs, videos, stack overflow.
+I am a code boot camp graduate. Where we used React on Front End. My first job company used Angular. 
+So, my main task was researching and finding good resources to learn. When You type _How to learn Angular?_ into Google, you will get many hits with online courses, blogs, youtube videos, and stack overflow. Where do I start? 
+There are a few ways to learn. Some people prefer to read documentation or blogs, while others are more visual and prefer video content, and others like hands-on practice or pair programming. 
+My first clue was to find somebody from content creators who know his stuff and I can learn. Soon I found out there are plenty and the content that time was available was outdated because of the Angular framework (in the beginning there was AngularJS). 
