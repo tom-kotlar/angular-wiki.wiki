@@ -6,9 +6,9 @@ I would suggest subscribing to this newsletter, it's eye-opening. Even if you ha
 
 **Written resources**
 * [Angular Documentation](https://angular.io/docs)
+* [AngularJS Wiki](https://www.angularjswiki.com/)
 * [Angular Blog](https://blog.angular.io/)
 * [Free Code Camp - Angular Blogs](https://www.freecodecamp.org/news/tag/angular/)
-* [AngularJS Wiki](https://www.angularjswiki.com/)
 * [Eneajahollari](https://eneajahollari.medium.com)
 
 **Podcasts**
@@ -17,13 +17,19 @@ I would suggest subscribing to this newsletter, it's eye-opening. Even if you ha
 * [The Angular Plus Show](https://open.spotify.com/show/1PrLErQHBqBhZsRV1KHhGM)
 
 **Online Courses**
+* [Fundamentals of Angular](https://thinkster.io/topics/angular2)
 * [Angular - The Complete Guide (2023 Edition)](https://www.udemy.com/course/the-complete-guide-to-angular-2/?utm_source=aff-campaign&utm_medium=udemyads&LSNPUBID=a1LgFw09t88&ranMID=47901&ranEAID=a1LgFw09t88&ranSiteID=a1LgFw09t88-YuAqTAW8mn6E2FZjHdZURA)
 * [The Complete Angular Course: Beginner to Advanced](https://www.udemy.com/course/the-complete-angular-master-class/)
-* [Fundamentals of Angular](https://thinkster.io/topics/angular2)
+
 
 **Youtube**
-
-
+* [Angular](https://www.youtube.com/@Angular)
+* [ngConf](https://www.youtube.com/@ngconfonline)
+* [Deborah Kurata](https://www.youtube.com/@deborah_kurata)
+* [JoshuaMorony](https://www.youtube.com/@JoshuaMorony)
+* [Decoded Frontend](https://www.youtube.com/@DecodedFrontend)
+* [Monster lessons Academy](https://www.youtube.com/@MonsterlessonsAcademy)
+* [Angular University](https://www.youtube.com/@AngularUniversity)
 
 
 
