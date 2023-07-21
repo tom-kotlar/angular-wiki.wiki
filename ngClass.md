@@ -26,12 +26,11 @@ ngClass goes beyond just toggling classes. It also enables you to iterate over o
 
 ```
 marvelHeroes = [
-    { id: 1, name: 'Spider-Man', type: 'hero', strength: 80 },
-    { id: 2, name: 'Black Widow', type: 'hero', strength: 70 },
-    { id: 3, name: 'Captain Marvel', type: 'hero', strength: 95 },
-    { id: 4, name: 'Thor', type: 'hero', strength: 90 },
-    { id: 5, name: 'Loki', type: 'villain', strength: 70 },
-   
+{ id: 1, name: 'Spider-Man', type: 'hero', strength: 80, canFly: false },
+    { id: 2, name: 'Black Widow', type: 'hero', strength: 85, canFly: false },
+    { id: 3, name: 'Captain Marvel', type: 'hero', strength: 95, canFly: true },
+    { id: 4, name: 'Thor', type: 'hero', strength: 90, canFly: true },
+    { id: 5, name: 'Loki', type: 'villain', strength: 70, canFly: false },
   ];
 
 ```
@@ -58,6 +57,35 @@ marvelHeroes = [
 ```
 
 We use the [ngSwitch] directive to evaluate the hero.type property. Based on the type ('hero' or 'villain'), the ngSwitch directive will apply the correct highlight class to the hero card.
+
+
+**Combining Classes:**
+ngClass allows you to combine multiple classes with ease. You can use it to toggle classes individually or combine them to create powerful compound styles. This consolidation of classes results in cleaner and more maintainable HTML templates.
+
+
+
+```
+<div class="container">
+  <div *ngFor="let hero of marvelHeroes" [ngClass]="['hero_card', 'highlight_' + hero.type, hero.canFly ? 'fly' : 'no-fly']">
+    <span>{{ hero.name }}</span>
+    <span>Strength: {{ hero.strength }}</span>
+  </div>
+</div>
+```
+
+```
+.fly {
+  background-color: #4caf50;
+  color: #ffffff;
+}
+
+.no-fly {
+  background-color: #ff4d4d;
+  color: #ffffff;
+}
+```
+
+The hero cards will be highlighted with green for heroes who can fly and red for heroes who cannot, based on the canFly property.
 
 
 
